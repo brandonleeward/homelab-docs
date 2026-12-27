@@ -1,0 +1,8 @@
+# Secrets & local overrides — never commit these
+.env
+*.key
+*.pem
+id_ed25519*
+01-wifi.yaml
+wpa-*.conf
+.DS_Store
