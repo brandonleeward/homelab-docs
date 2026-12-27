@@ -7,3 +7,4 @@ Operational runbooks, architecture notes, and postmortems for my bare-metal Ubun
 
 ## Log
 - **2026-12-27:** Headless bring-up complete ([runbook](runbooks/dell-lab-setup.md)) and Wi-Fi SSID postmortem ([postmortem](postmortems/2026-12-27-wpa-supplicant-trailing-space.md)).
+- **2026-12-27:** SSH key hardening complete ([runbook](runbooks/dell-lab-ssh-hardening.md)).
